@@ -1,0 +1,35 @@
+{
+  "name": "Harvester Mission Fellowship - Bible Reader",
+  "short_name": "Bible Reader",
+  "description": "Read the Bible in multiple versions with offline support",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#c9a84c",
+  "background_color": "#0e1117",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Read Genesis",
+      "short_name": "Genesis",
+      "description": "Open to Genesis chapter 1",
+      "url": "/index.html?book=Genesis&chapter=1",
+      "icons": [{"src": "/icon-192.png", "sizes": "192x192"}]
+    }
+  ],
+  "prefer_related_applications": false
+}
